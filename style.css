@@ -1,37 +1,6 @@
 /* ---------- Tokens ---------- */
 :root {
-  --paper: #f2ede3;
-  --paper-2: #ebe4d6;
-  --ink: #1a1915;
-  --ink-2: #4a463d;
-  --muted: #7d766a;
-  --line: #d6cdbb;
-  --route: #e0491f;
-  --route-soft: rgba(224, 73, 31, 0.14);
-  --contour: rgba(74, 70, 61, 0.16);
-  --contour-strong: rgba(74, 70, 61, 0.30);
-  --card: rgba(250, 247, 240, 0.78);
-
-  --f-display: "Instrument Serif", Georgia, serif;
-  --f-body: "Geist", "Helvetica Neue", Arial, sans-serif;
-  --f-mono: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0d1314;
-    --paper-2: #121a1c;
-    --ink: #ece6d8;
-    --ink-2: #bdb6a6;
-    --muted: #7f8a86;
-    --line: #26322f;
-    --route: #ff6a3d;
-    --route-soft: rgba(255, 106, 61, 0.16);
-    --contour: rgba(120, 190, 170, 0.11);
-    --contour-strong: rgba(120, 190, 170, 0.24);
-    --card: rgba(18, 26, 28, 0.78);
-  }
-}
-:root[data-theme="dark"] {
+  color-scheme: dark;
   --paper: #0d1314;
   --paper-2: #121a1c;
   --ink: #ece6d8;
@@ -43,6 +12,10 @@
   --contour: rgba(120, 190, 170, 0.11);
   --contour-strong: rgba(120, 190, 170, 0.24);
   --card: rgba(18, 26, 28, 0.78);
+
+  --f-display: "Instrument Serif", Georgia, serif;
+  --f-body: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 
 /* ---------- Base ---------- */
@@ -54,7 +27,6 @@ body {
   font: 400 17px/1.65 var(--f-body);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  transition: background-color .4s ease, color .4s ease;
 }
 a { color: inherit; }
 ::selection { background: var(--route); color: var(--paper); }

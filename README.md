@@ -6,7 +6,7 @@ Tasarım fikri bir "kariyer haritası": arka planda canlı topoğrafik eş yüks
 
 - `index.html` — İngilizce
 - `index_tr.html` — Türkçe
-- `style.css` — ortak stil (açık/koyu tema, mobil uyumlu)
-- `script.js` — topoğrafik arka plan, rota animasyonu, tema düğmesi
+- `style.css` — ortak stil (yalnızca koyu tema, mobil uyumlu)
+- `script.js` — topoğrafik arka plan, rota animasyonu
 
 Saf HTML, CSS ve JS; derleme adımı yok. Yazı tipleri Google Fonts'tan (Instrument Serif, Geist, Geist Mono).

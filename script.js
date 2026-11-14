@@ -3,27 +3,6 @@
   root.classList.remove('no-js');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Theme toggle ---------- */
-  const store = {
-    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch { /* ignore */ } },
-  };
-  const saved = store.get('theme');
-  if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
-  const isDark = () =>
-    root.dataset.theme ? root.dataset.theme === 'dark'
-      : window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const themeBtn = document.getElementById('theme');
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const next = isDark() ? 'light' : 'dark';
-      root.dataset.theme = next;
-      store.set('theme', next);
-      readColors();
-      if (reduce) draw(0);
-    });
-  }
-
   /* ---------- Topographic contour background ---------- */
   const canvas = document.getElementById('topo');
   const ctx = canvas.getContext('2d');
@@ -115,7 +94,6 @@
   readColors();
   resize();
   window.addEventListener('resize', () => { resize(); draw(performance.now()); });
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readColors(); draw(performance.now()); });
 
   if (reduce) {
     draw(0);
