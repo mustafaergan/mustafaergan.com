@@ -1,94 +1,157 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mustafa Ergan</title>
   <meta name="description" content="Mustafa Ergan'ın kariyerine dair yoruma dayalı bir özet: kurumsal yazılım mimarisi, dağıtık sistemler ve yapay zeka destekli geliştirme.">
+  <meta name="theme-color" content="#f2ede3">
   <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e0491f'/%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23e0491f' stroke-width='2' opacity='.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<canvas id="topo" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
 <div class="wrap">
 
-  <nav class="lang">
-    <a href="index.html">EN</a>
-    <a href="index_tr.html" class="active">TR</a>
+  <nav class="bar">
+    <a class="mark mono" href="#top"><i></i>Kariyer haritası</a>
+    <div class="tools">
+      <a class="chip" href="index.html" hreflang="en">EN</a>
+      <a class="chip" href="index_tr.html" aria-current="page">TR</a>
+      <button class="chip" id="theme" type="button" aria-label="Açık/koyu tema">◐</button>
+    </div>
   </nav>
 
-  <header>
-    <h1>Mustafa Ergan</h1>
-    <p class="tagline">Yazılım mimarı · Dağıtık sistemler · Yapay zeka destekli geliştirme</p>
-    <p class="links">
-      <a href="https://www.linkedin.com/in/mustafaergan">LinkedIn</a>
-      <a href="https://github.com/mustafaergan">GitHub</a>
-      <a href="https://mustafaergan.medium.com/">Medium</a>
-    </p>
+  <header class="hero" id="top">
+    <div class="eyebrow">
+      <span class="mono">Pafta 01 · Özet</span>
+      <span class="mono">Yazılım mimarisi</span>
+    </div>
+    <h1><span>Mustafa</span><span><em>Ergan</em></span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="tagline">Karmaşık, yüksek hacimli işleri sade ve ölçeklenebilir sistemlere dönüştüren bir yazılım mimarı.</p>
+        <p class="links">
+          <a class="chip" href="https://www.linkedin.com/in/mustafaergan">LinkedIn ↗</a>
+          <a class="chip" href="https://github.com/mustafaergan">GitHub ↗</a>
+          <a class="chip" href="https://mustafaergan.medium.com/">Medium ↗</a>
+        </p>
+      </div>
+      <aside class="legend" aria-label="Harita lejantı">
+        <span class="mono">Lejant</span>
+        <dl>
+          <dt>Ölçek</dt><dd>1 : 12+ yıl</dd>
+          <dt>Rota</dt><dd>CBS → Sigorta → Ürün → YZ</dd>
+          <dt>Arazi</dt><dd>Java, dağıtık sistemler</dd>
+          <dt>Konum</dt><dd>Şu an: yapay zeka</dd>
+        </dl>
+        <div class="scale" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+      </aside>
+    </div>
+    <a class="scroll-hint mono" href="#okuma">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      Rotayı izle
+    </a>
   </header>
 
-  <p class="lead">
-    On iki yılı aşkın bir kariyere bakınca öne çıkan şey tek bir teknoloji değil, bir eğilim:
-    karmaşık ve yüksek hacimli işleri sade, ölçeklenebilir sistemlere dönüştürmek.
-    Haritalar üzerinde çalışan coğrafi sistemlerle başlayan yol, milyonlarca işlemi taşıyan
-    sigorta platformlarından geçip bugün yapay zekanın yazılım geliştirmeye nasıl
-    yerleştirileceği sorusuna varıyor.
-  </p>
+  <section class="lead" aria-label="Kısaca">
+    <p>On iki yılı aşkın bir kariyerde öne çıkan şey tek bir teknoloji değil, bir eğilim:
+    <mark>karmaşık olanı sade</mark>, <mark>büyük olanı dayanıklı</mark> kılmak.
+    Haritalarla başlayan yol bugün <em>yapay zekaya</em> varıyor.</p>
+  </section>
 
-  <section>
-    <h2>Kariyerin bir okuması</h2>
-
-    <div class="chapter">
-      <h3>Haritalarla başlayan mühendislik</h3>
-      <p class="where">Coğrafi bilgi sistemleri · Enerji ve kamu projeleri</p>
-      <p>İlk yıllar, mekânsal veriyle uğraşan zorlu projelerde geçmiş: afet yönetimi için kurulan
-      bir CBS altyapısı ve enerji dağıtım varlıklarının harita üzerinde yönetimi gibi.
-      Bu dönemin izi, sonraki işlerde de görülen bir alışkanlık: veriyi önce modellemek,
-      sonra kodlamak.</p>
+  <section class="sec" id="okuma">
+    <div class="sec-head">
+      <h2>Kariyerin bir <em>okuması</em></h2>
+      <span class="mono">4 durak</span>
     </div>
 
-    <div class="chapter">
-      <h3>Ölçekle tanışma</h3>
-      <p class="where">Sigorta ve finans · Kurumsal entegrasyon</p>
-      <p>Kariyerin ağırlık merkezi büyük sigorta sistemleri. Poliçe üretimi, tahsilat ve sağlık
-      provizyonu gibi hata payı düşük, hacmi yüksek alanlarda Spring Boot, Kafka, Redis ve Oracle
-      ile mikro hizmetler kurulmuş. Buradaki asıl katkı tek tek özelliklerden çok, sistemin
-      yük altında ayakta kalmasını ve hızlı yanıt vermesini sağlayan mimari iyileştirmeler.</p>
-    </div>
+    <div class="route">
+      <div class="rail" aria-hidden="true"><div class="rail-fill"></div></div>
 
-    <div class="chapter">
-      <h3>Kendi aracını yapan geliştirici</h3>
-      <p class="where">Çevik Çözüm · Kurucu</p>
-      <p>Kurumsal projelerde tekrar tekrar karşılaşılan bir derdin, yavaş ve dağınık veritabanı
-      sorun gidermenin çözümü olarak Query Runner doğmuş. Bu, başkasının sorununu çözmekten
-      kendi ürününü ortaya koymaya geçişi gösteren bir adım.</p>
-    </div>
+      <article class="stop reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="card">
+          <div class="meta"><span class="mono">Durak 01</span><span class="mono">Başlangıç</span></div>
+          <h3>Haritalarla başlayan mühendislik</h3>
+          <p class="where">Coğrafi bilgi sistemleri · Enerji ve kamu</p>
+          <p>İlk yıllar mekânsal veriyle uğraşan zorlu projelerde geçmiş: afet yönetimi için kurulan bir CBS altyapısı, enerji dağıtım varlıklarının harita üzerinde yönetimi. Buradan kalan alışkanlık sonraki her işte görülüyor: önce veriyi modelle, sonra kodla.</p>
+        </div>
+      </article>
 
-    <div class="chapter">
-      <h3>Bugün: yapay zeka ile yazılım</h3>
-      <p class="where">Optona · Yapay zeka çözümleri mimarı</p>
-      <p>Güncel odak, LLM destekli geliştirme akışları, akıllı ajanlar ve otomasyon. Kurumsal
-      dünyada edinilen disiplin, burada deneysel teknolojileri gerçek iş problemlerine
-      bağlamak için kullanılıyor.</p>
+      <article class="stop reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="card">
+          <div class="meta"><span class="mono">Durak 02</span><span class="mono">Ağırlık merkezi</span></div>
+          <h3>Ölçekle tanışma</h3>
+          <p class="where">Sigorta ve finans · Kurumsal entegrasyon</p>
+          <p>Poliçe üretimi, tahsilat ve sağlık provizyonu: hata payı düşük, hacmi yüksek alanlar. Spring Boot, Kafka, Redis ve Oracle ile kurulan mikro hizmetlerde asıl katkı tek tek özellikler değil, sistemi yük altında ayakta ve hızlı tutan mimari kararlar.</p>
+        </div>
+      </article>
+
+      <article class="stop reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="card">
+          <div class="meta"><span class="mono">Durak 03</span><span class="mono">Kendi ürünü</span></div>
+          <h3>Kendi aracını yapan geliştirici</h3>
+          <p class="where">Çevik Çözüm · Kurucu</p>
+          <p>Kurumsal projelerde tekrar tekrar karşılaşılan bir dert, yavaş ve dağınık veritabanı sorun giderme, Query Runner'ı doğurmuş. Başkasının sorununu çözmekten kendi ürününü ortaya koymaya geçiş.</p>
+        </div>
+      </article>
+
+      <article class="stop reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="card">
+          <div class="meta"><span class="mono">Durak 04</span><span class="mono">Bugün</span></div>
+          <h3>Yapay zeka ile yazılım</h3>
+          <p class="where">Optona · Yapay zeka çözümleri mimarı</p>
+          <p>LLM destekli geliştirme akışları, akıllı ajanlar ve otomasyon. Kurumsal dünyada edinilen disiplin, deneysel teknolojileri gerçek iş problemlerine bağlamak için kullanılıyor.</p>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section>
-    <h2>Öne çıkan izlenimler</h2>
+  <section class="sec">
+    <div class="sec-head">
+      <h2>Öne çıkan <em>izlenimler</em></h2>
+      <span class="mono">Arazi notları</span>
+    </div>
     <ul class="notes">
-      <li><strong>Üretimde sınanmış bir mimar</strong>
-        Tasarım kararları kâğıt üzerinde değil, gerçek kullanıcı ve gerçek yük altında çalışan sistemlerde verilmiş.</li>
-      <li><strong>Öğretmeyi seven biri</strong>
-        Uzun süre yazılım eğitmenliği yapmış olması, ekiplerde mentorluk ve teknik rehberlik rolüyle tutarlı.</li>
-      <li><strong>Farklı disiplinlerden beslenen bakış</strong>
-        Mühendislik ve yönetim bilişim sistemleri eğitimi, teknik kararları iş tarafının diliyle anlatabilmeyi kolaylaştırıyor.</li>
-      <li><strong>Merakı güncel</strong>
-        On yılı aşkın Java deneyimine rağmen yeni araçlara mesafeli değil; yapay zekaya geçiş bunun en net örneği.</li>
+      <li class="reveal">
+        <svg class="sym" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 30 L14 12 L20 22 L25 14 L32 30 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <h3>Üretimde sınanmış</h3>
+        <p>Tasarım kararları kâğıt üzerinde değil, gerçek kullanıcı ve gerçek yük altında çalışan sistemlerde verilmiş.</p>
+      </li>
+      <li class="reveal">
+        <svg class="sym" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M18 6v24M6 18h24" stroke="currentColor" stroke-width="1.6"/></svg>
+        <h3>Öğretmeyi seven</h3>
+        <p>Uzun süre yazılım eğitmenliği yapmış olması, ekiplerde mentorluk ve teknik rehberlik rolüyle tutarlı.</p>
+      </li>
+      <li class="reveal">
+        <svg class="sym" viewBox="0 0 36 36" aria-hidden="true"><circle cx="13" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="23" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <h3>Disiplinler arası</h3>
+        <p>Mühendislik ve yönetim bilişim sistemleri eğitimi, teknik kararları iş tarafının diliyle anlatmayı kolaylaştırıyor.</p>
+      </li>
+      <li class="reveal">
+        <svg class="sym" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4 L22 14 L32 18 L22 22 L18 32 L14 22 L4 18 L14 14 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <h3>Merakı güncel</h3>
+        <p>On yılı aşkın Java deneyimine rağmen yeni araçlara mesafeli değil; yapay zekaya geçiş bunun en net örneği.</p>
+      </li>
     </ul>
   </section>
 
-  <section>
-    <h2>Teknik çekirdek</h2>
-    <div class="tags">
+  <section class="sec">
+    <div class="sec-head">
+      <h2>Teknik <em>arazi</em></h2>
+      <span class="mono">Sık geçilen yollar</span>
+    </div>
+    <div class="stack reveal">
       <span>Java</span><span>Spring Boot</span><span>Mikro hizmetler</span><span>Kafka</span>
       <span>Redis</span><span>Oracle</span><span>PostgreSQL / PostGIS</span><span>React</span>
       <span>Angular</span><span>Docker</span><span>CI/CD</span><span>Python</span>
@@ -97,10 +160,14 @@
   </section>
 
   <footer>
-    Bu sayfa ayrıntılı bir özgeçmiş değil, bir kariyerin kısa bir yorumudur.
-    Daha fazlası için <a href="https://www.linkedin.com/in/mustafaergan">LinkedIn</a>.
+    <p class="big">Bu sayfa bir özgeçmiş değil, bir kariyerin kısa bir yorumu. Ayrıntılar <a href="https://www.linkedin.com/in/mustafaergan">LinkedIn'de</a>.</p>
+    <div class="row">
+      <span class="mono">mustafaergan.com</span>
+      <span class="mono">Haritanın sonu · Rota devam ediyor</span>
+    </div>
   </footer>
 
 </div>
+<script src="script.js" defer></script>
 </body>
 </html>
