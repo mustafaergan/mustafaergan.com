@@ -1,0 +1,2 @@
+# robots.txt ve llms.txt gibi metin dosyaları UTF-8 olarak sunulsun (Türkçe harfler bozulmasın)
+AddDefaultCharset utf-8
