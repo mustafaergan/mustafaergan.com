@@ -1,0 +1,36 @@
+# Mustafa Ergan
+
+> Mustafa Ergan is a software architect with more than fourteen years of experience. This site is a short, interpretive reading of his career, not a CV: from geographic information systems, through high-volume insurance and finance systems, to his own product and today's work on AI.
+
+He currently works as an AI solutions architect at Optona and is the founder of Çevik Çözüm. The common thread of the career is making the complex simple and the large resilient.
+
+## Career in four stops
+
+- Engineering that started with maps (GIS, energy and public sector): a GIS platform for disaster management and map-based management of energy distribution assets. The habit that stayed: model the data first, then write the code.
+- Meeting scale (insurance and finance, enterprise integration): policy issuance, collections and health claim authorisation in microservices built with Spring Boot, Kafka, Redis and Oracle. The contribution is the architectural decisions that keep the system standing and fast under load.
+- A developer who builds his own tools (Çevik Çözüm, founder): slow and scattered database troubleshooting in enterprise projects led to Query Runner, his own product.
+- Software with AI (Optona, AI solutions architect): LLM-assisted development workflows, intelligent agents and automation applied to real business problems.
+
+## Technical terrain
+
+Java, Spring Boot, microservices, Kafka, Redis, Oracle, PostgreSQL / PostGIS, React, Angular, Docker, CI/CD, Python, LLM integration, event-driven architecture.
+
+## Pages
+
+- [Career map (English)](https://mustafaergan.com/)
+- [Kariyer haritası (Türkçe)](https://mustafaergan.com/index_tr.html)
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/mustafaergan): career details
+- [GitHub](https://github.com/mustafaergan)
+- [Medium](https://mustafaergan.medium.com/)
+
+## Related
+
+- [Optona](https://optona.tr/): AI agents and automation for companies
+- [Çevik Çözüm](https://cevikcozum.com/): software consulting, architecture and training
+
+## Türkçe özet
+
+Mustafa Ergan, on dört yılı aşkın deneyimi olan bir yazılım mimarı. Bu site bir özgeçmiş değil, kariyerinin kısa bir yorumu: coğrafi bilgi sistemleriyle başlayan yol, sigorta ve finansın yüksek hacimli sistemlerinden ve kendi ürününden geçip bugün yapay zekâya varıyor. Şu anda Optona'da yapay zekâ çözümleri mimarı, Çevik Çözüm'ün de kurucusu.
